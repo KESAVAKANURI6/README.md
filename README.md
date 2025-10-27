@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm KESAVA KANURI</h1>
-<h3 align="center">A passionate Web Developer from India</h3>
+<h3 align="center">A passionate Web Developer </h3>
 
 
 # 💫 About Me:
